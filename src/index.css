@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-ground: #f7f8fa;
+  --surface: #ffffff;
+  --border-subtle: #e4e7ec;
+  --ink-primary: #101828;
+  --ink-muted: #475467;
+  --accent: #1d4ed8;
+  --allowed: #0f766e;
+  --throttled: #dc2626;
+  --leak: #d97706;
+}
+
+html {
+  font-family: "Space Grotesk", system-ui, -apple-system, sans-serif;
+  scroll-behavior: smooth;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
